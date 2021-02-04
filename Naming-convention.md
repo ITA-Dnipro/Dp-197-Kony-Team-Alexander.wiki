@@ -3,3 +3,4 @@
 * Button - **btn**Name
 * Segment - **lst**Name
 * Flex Conteiner - **flx**Name
+* Lable - **lbl**Name
