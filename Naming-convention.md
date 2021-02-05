@@ -4,4 +4,4 @@
 * Segment - **lst**Name
 * Flex Conteiner - **flx**Name
 * Lable - **lbl**Name
-* TextBox - **imp**Name
+* TextBox - **inp**Name
